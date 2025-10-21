@@ -1,0 +1,28 @@
+{
+	"name": "babylon-mapping-system",
+	"version": "1.0.0",
+	"description": "A Mapbox-like mapping system built with Babylon.js",
+	"type": "module",
+	"main": "dist/index.html",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc --noEmit && vite build",
+		"preview": "vite preview"
+	},
+	"keywords": [
+		"babylonjs",
+		"mapping",
+		"3d",
+		"webgl",
+		"maps"
+	],
+	"author": "",
+	"license": "MIT",
+	"devDependencies": {
+		"typescript": "^5.2.2",
+		"vite": "^5.0.0"
+	},
+	"dependencies": {
+		"@babylonjs/core": "^7.0.0"
+	}
+}
